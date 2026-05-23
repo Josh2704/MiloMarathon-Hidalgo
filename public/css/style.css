@@ -1,0 +1,131 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+
+/* FORM CONTAINER */
+.container {
+    width: 28%; /* reduced from 32% */
+    margin: auto;
+    background: white;
+    padding: 12px 16px; /* slightly smaller padding */
+    border-radius: 8px; /* reduced radius */
+    margin-top: 12px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+.milo {
+    text-align: center;
+    font-size: 22px; /* reduced from 26px */
+    color: #0b7a0b;
+    font-weight: bold;
+}
+
+h1 {
+    text-align: center;
+    color: green;
+    margin-bottom: 16px; /* reduced spacing */
+    font-size: 20px; /* smaller heading */
+}
+
+/* INPUTS */
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 6px; /* reduced from 8px */
+    margin-top: 3px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 13px; /* slightly smaller text */
+}
+
+/* BUTTONS */
+button {
+    background: green;
+    color: white;
+    padding: 8px 16px; /* reduced size */
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+button:hover {
+    background: darkgreen;
+}
+
+/* ERROR BOX */
+.error-box {
+    background: #ffdede;
+    color: red;
+    padding: 8px;
+    margin-bottom: 12px;
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+
+
+
+body{
+            font-family:Arial;
+            background:#f4f4f4;
+        }
+
+        .container{
+            width:90%;
+            margin:auto;
+            background:white;
+            padding:20px;
+            margin-top:30px;
+            border-radius:10px;
+        }
+
+        h1{
+            color:green;
+            text-align:center;
+        }
+
+        table{
+            width:100%;
+            border-collapse:collapse;
+        }
+
+        table, th, td{
+            border:1px solid #ccc;
+        }
+
+        th{
+            background:green;
+            color:white;
+            padding:10px;
+        }
+
+        td{
+            padding:10px;
+        }
+
+        .search{
+            margin-bottom:20px;
+        }
+
+        input{
+            padding:10px;
+        }
+
+        button{
+            padding:10px;
+            background:green;
+            color:white;
+            border:none;
+        }
+
+        a{
+            text-decoration:none;
+            color:white;
+        }
